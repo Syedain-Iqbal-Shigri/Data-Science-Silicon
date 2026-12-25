@@ -1,0 +1,27 @@
+@"
+# Data — never commit
+data/
+*.csv
+*.parquet
+*.pkl
+*.joblib
+
+# Models
+models/
+
+# Secrets
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+"@ | Out-File -Encoding utf8 .gitignore
