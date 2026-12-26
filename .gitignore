@@ -1,5 +1,4 @@
-@"
-# Data — never commit
+# Data - never commit
 data/
 *.csv
 *.parquet
@@ -25,7 +24,6 @@ venv/
 .vscode/
 .idea/
 
-# Manim output — never commit
+# Manim output - never commit
 media/
 manim-math/media/
-"@ | Out-File -Encoding utf8 .gitignore
