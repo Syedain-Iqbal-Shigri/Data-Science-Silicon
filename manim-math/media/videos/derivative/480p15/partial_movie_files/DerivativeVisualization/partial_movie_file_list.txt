@@ -1,0 +1,7 @@
+# This file records the segment order used by Manim.
+file 'file:E:/Data-Science-Silicon/manim-math/media/videos/derivative/480p15/partial_movie_files/DerivativeVisualization/2f023a7b2c78646ba8e3deb80953603ef5d7a144e097bdfb2b2f3bfb386d6d7b.mp4'
+file 'file:E:/Data-Science-Silicon/manim-math/media/videos/derivative/480p15/partial_movie_files/DerivativeVisualization/9afca3f8b050b3e7ccbee9e4686b371852671171b907a631dbf4104f20b9d2af.mp4'
+file 'file:E:/Data-Science-Silicon/manim-math/media/videos/derivative/480p15/partial_movie_files/DerivativeVisualization/8be25de69d68a6aaa5d18c4942e880944d5e803a57b112427c8f109cceffd8f6.mp4'
+file 'file:E:/Data-Science-Silicon/manim-math/media/videos/derivative/480p15/partial_movie_files/DerivativeVisualization/dbbd70b4bd328cadc9cca0a5e8209b476266682f3fe653fd7f7d22e68aa81029.mp4'
+file 'file:E:/Data-Science-Silicon/manim-math/media/videos/derivative/480p15/partial_movie_files/DerivativeVisualization/23ad1c9a5541b6ea6a366e300ee697f4440b8c5f428f75e14ea9c3d8ea9d4bce.mp4'
+file 'file:E:/Data-Science-Silicon/manim-math/media/videos/derivative/480p15/partial_movie_files/DerivativeVisualization/d9db364aa58ef33860ca3e3250d8ee59f7dbcbdf42d12b0e19b1f3026e34b879.mp4'
