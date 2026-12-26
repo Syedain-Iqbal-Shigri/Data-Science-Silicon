@@ -24,4 +24,8 @@ venv/
 .DS_Store
 .vscode/
 .idea/
+
+# Manim output — never commit
+media/
+manim-math/media/
 "@ | Out-File -Encoding utf8 .gitignore
